@@ -16,13 +16,24 @@ fixit/            catalogue.py  23 faults x 7 trades, phrase sets A (train) / B 
                   agents/       llm_proposer.py (LiteLLM, fc/react) | surrogate.py (scripted) | guardrail.py (hybrid layer)
                   evaluate.py   episode runner, pass^k, bootstrap CI
 experiments/      exp_triage.py  exp_negotiation.py  exp_vendor_learning.py  exp_main.py
+artifacts/        trained triage model (triage_model.pkl) and tuned offer parameters (offer_params.json)
+docs/             methodology and experiment write-up
 tests/            17 unit tests (rules, scoring, pass^k, LLM plumbing with a fake backend)
 results/          json + png from the runs reported in the methodology document
 ```
 
-## Run
-```
+## Setup
+Create and activate a Python 3.10+ virtual environment, then install dependencies and the spaCy model:
+```bash
+python -m venv .venv
+# Windows (PowerShell): .venv\Scripts\Activate.ps1
+# Linux/macOS:          source .venv/bin/activate
 pip install -r requirements.txt
+python -m spacy download en_core_web_md
+```
+
+## Run
+```bash
 python -m pytest -q tests
 python experiments/exp_triage.py          # trains artifacts/triage_model.pkl
 python experiments/exp_negotiation.py     # tunes artifacts/offer_params.json
