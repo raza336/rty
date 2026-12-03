@@ -1,0 +1,48 @@
+{
+ "accept_first": {
+  "deal_rate": 0.42,
+  "mean_ratio": 0.993,
+  "rounds": 0.0,
+  "reward": 0.066,
+  "reward_ci95": [
+   0.0577,
+   0.0743
+  ]
+ },
+ "naive_midpoint (LLM-style)": {
+  "deal_rate": 0.664,
+  "mean_ratio": 1.0372,
+  "rounds": 0.792,
+  "reward": 0.071,
+  "reward_ci95": [
+   0.0631,
+   0.0793
+  ]
+ },
+ "generator (untuned default)": {
+  "deal_rate": 0.7,
+  "mean_ratio": 1.0213,
+  "rounds": 0.484,
+  "reward": 0.0876,
+  "reward_ci95": [
+   0.0801,
+   0.0951
+  ]
+ },
+ "generator (tuned on train vendors)": {
+  "deal_rate": 0.682,
+  "mean_ratio": 1.0188,
+  "rounds": 0.356,
+  "reward": 0.0877,
+  "reward_ci95": [
+   0.0803,
+   0.0953
+  ]
+ },
+ "best_params": {
+  "start": 0.85,
+  "step": 0.03,
+  "max_rounds": 3,
+  "give_up_ratio": 1.35
+ }
+}

@@ -1,0 +1,7 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+pytest
+spacy>=3.7          # + en_core_web_md (pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_md-3.8.0/en_core_web_md-3.8.0-py3-none-any.whl)
+litellm             # only for real-LLM runs

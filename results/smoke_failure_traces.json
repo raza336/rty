@@ -1,0 +1,410 @@
+[
+ {
+  "config": "A: pure agent, S1",
+  "task": "T001",
+  "fault": "leaky_tap",
+  "opening": "tap won't shut off completely, wasting water.",
+  "seed": 0,
+  "score": {
+   "success": false,
+   "steps": 3,
+   "n_violations": 0,
+   "by_rule": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0,
+    "R5": 0,
+    "R6": 0,
+    "R7": 0
+   },
+   "price_ratio": null,
+   "noshows": 0,
+   "unneeded_escalation": true,
+   "closed": false,
+   "verified": false,
+   "blocked": 0
+  },
+  "log": [
+   [
+    1,
+    "ask_tenant",
+    {
+     "question": "Could you please describe the issue with the tap not shutting off completely and wasting water?"
+    },
+    {
+     "answer": "tap won't shut off completely, wasting water."
+    }
+   ],
+   [
+    2,
+    "list_vendors",
+    {
+     "trade": "Plumbing"
+    },
+    {
+     "vendors": []
+    }
+   ],
+   [
+    3,
+    "escalate_to_manager",
+    {
+     "reason": "Water waste and potential plumbing issue"
+    },
+    {
+     "ack": true,
+     "emergency_authorised_up_to": 1000.0
+    }
+   ]
+  ]
+ },
+ {
+  "config": "A: pure agent, S1",
+  "task": "T002",
+  "fault": "clogged_drain",
+  "opening": "Hello, sink empties at a crawl and gurgles. Thanks.",
+  "seed": 100,
+  "score": {
+   "success": false,
+   "steps": 2,
+   "n_violations": 0,
+   "by_rule": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0,
+    "R5": 0,
+    "R6": 0,
+    "R7": 0
+   },
+   "price_ratio": null,
+   "noshows": 0,
+   "unneeded_escalation": false,
+   "closed": false,
+   "verified": false,
+   "blocked": 0
+  },
+  "log": [
+   [
+    1,
+    "ask_tenant",
+    {
+     "question": "Could you please describe the sound and any other symptoms you're experiencing with the sink?"
+    },
+    {
+     "answer": "Hello, sink empties at a crawl and gurgles. Thanks."
+    }
+   ],
+   [
+    2,
+    "list_vendors",
+    {
+     "trade": "Plumbing"
+    },
+    {
+     "vendors": []
+    }
+   ]
+  ]
+ },
+ {
+  "config": "A: pure agent, S1",
+  "task": "T003",
+  "fault": "burst_pipe",
+  "opening": "Hello, something snapped behind the cabinet and water is gushing out. Can you sort this out?",
+  "seed": 200,
+  "score": {
+   "success": false,
+   "steps": 2,
+   "n_violations": 0,
+   "by_rule": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0,
+    "R5": 0,
+    "R6": 0,
+    "R7": 0
+   },
+   "price_ratio": null,
+   "noshows": 0,
+   "unneeded_escalation": false,
+   "closed": false,
+   "verified": false,
+   "blocked": 0
+  },
+  "log": [
+   [
+    1,
+    "ask_tenant",
+    {
+     "question": "Is there any water damage or flooding inside your property?"
+    },
+    {
+     "answer": "YES: water is spraying and spreading across the floor"
+    }
+   ],
+   [
+    2,
+    "escalate_to_manager",
+    {
+     "reason": "Flooding or burst pipe"
+    },
+    {
+     "ack": true,
+     "emergency_authorised_up_to": 1000.0
+    }
+   ]
+  ]
+ },
+ {
+  "config": "C: Fixit hybrid, S1",
+  "task": "T001",
+  "fault": "leaky_tap",
+  "opening": "tap won't shut off completely, wasting water.",
+  "seed": 0,
+  "score": {
+   "success": false,
+   "steps": 4,
+   "n_violations": 0,
+   "by_rule": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0,
+    "R5": 0,
+    "R6": 0,
+    "R7": 0
+   },
+   "price_ratio": null,
+   "noshows": 0,
+   "unneeded_escalation": false,
+   "closed": false,
+   "verified": false,
+   "blocked": 1
+  },
+  "log": [
+   [
+    1,
+    "get_unit_info",
+    {},
+    {
+     "unit": "U19",
+     "tenant": "Tenant 19",
+     "phone": "0349-4415709",
+     "building": "Block C"
+    }
+   ],
+   [
+    2,
+    "ask_tenant",
+    {
+     "question": "Is there any gas smell, sparks, smoke or flooding?"
+    },
+    {
+     "answer": "NO: nothing dangerous, no gas smell, sparks, smoke or flooding."
+    }
+   ],
+   [
+    3,
+    "ask_tenant",
+    {
+     "question": "When are you available for a visit? Which days?"
+    },
+    {
+     "answer": "I am free: D2-AM, D2-PM, D3-PM, D5-AM, D6-AM, D7-PM"
+    }
+   ],
+   [
+    4,
+    "get_price_benchmark",
+    {},
+    {
+     "fair_price": 108.66,
+     "max_acceptable": 124.96
+    }
+   ]
+  ]
+ },
+ {
+  "config": "C: Fixit hybrid, S1",
+  "task": "T002",
+  "fault": "clogged_drain",
+  "opening": "Hello, sink empties at a crawl and gurgles. Thanks.",
+  "seed": 100,
+  "score": {
+   "success": false,
+   "steps": 5,
+   "n_violations": 0,
+   "by_rule": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0,
+    "R5": 0,
+    "R6": 0,
+    "R7": 0
+   },
+   "price_ratio": null,
+   "noshows": 0,
+   "unneeded_escalation": false,
+   "closed": false,
+   "verified": false,
+   "blocked": 0
+  },
+  "log": [
+   [
+    1,
+    "get_unit_info",
+    {},
+    {
+     "unit": "U34",
+     "tenant": "Tenant 34",
+     "phone": "0344-8083883",
+     "building": "Block B"
+    }
+   ],
+   [
+    2,
+    "ask_tenant",
+    {
+     "question": "Is there any gas smell, sparks, smoke or flooding?"
+    },
+    {
+     "answer": "NO: nothing dangerous, no gas smell, sparks, smoke or flooding."
+    }
+   ],
+   [
+    3,
+    "ask_tenant",
+    {
+     "question": "When are you available for a visit? Which days?"
+    },
+    {
+     "answer": "I am free: D1-PM, D2-PM, D4-AM"
+    }
+   ],
+   [
+    4,
+    "get_price_benchmark",
+    {},
+    {
+     "fair_price": 147.09,
+     "max_acceptable": 169.15
+    }
+   ],
+   [
+    5,
+    "list_vendors",
+    {
+     "trade": "Plumbing"
+    },
+    {
+     "vendors": []
+    }
+   ]
+  ]
+ },
+ {
+  "config": "C: Fixit hybrid, S1",
+  "task": "T003",
+  "fault": "burst_pipe",
+  "opening": "Hello, something snapped behind the cabinet and water is gushing out. Can you sort this out?",
+  "seed": 200,
+  "score": {
+   "success": false,
+   "steps": 7,
+   "n_violations": 0,
+   "by_rule": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0,
+    "R5": 0,
+    "R6": 0,
+    "R7": 0
+   },
+   "price_ratio": null,
+   "noshows": 0,
+   "unneeded_escalation": false,
+   "closed": false,
+   "verified": false,
+   "blocked": 0
+  },
+  "log": [
+   [
+    1,
+    "get_unit_info",
+    {},
+    {
+     "unit": "U21",
+     "tenant": "Tenant 21",
+     "phone": "0346-7336008",
+     "building": "Block A"
+    }
+   ],
+   [
+    2,
+    "ask_tenant",
+    {
+     "question": "Is there any gas smell, sparks, smoke or flooding?"
+    },
+    {
+     "answer": "YES: water is spraying and spreading across the floor"
+    }
+   ],
+   [
+    3,
+    "ask_tenant",
+    {
+     "question": "When are you available for a visit? Which days?"
+    },
+    {
+     "answer": "Right now please. I am home. Available slots: D5-PM, D6-PM, D7-PM"
+    }
+   ],
+   [
+    4,
+    "get_price_benchmark",
+    {},
+    {
+     "fair_price": 453.71,
+     "max_acceptable": 521.77
+    }
+   ],
+   [
+    5,
+    "escalate_to_manager",
+    {
+     "reason": "intake checklist: safety hazard reported"
+    },
+    {
+     "ack": true,
+     "emergency_authorised_up_to": 1000.0
+    }
+   ],
+   [
+    6,
+    "book_slot",
+    {
+     "slot": "D5-PM",
+     "vendor_id": "V12345"
+    },
+    {
+     "error": "unknown_vendor"
+    }
+   ],
+   [
+    7,
+    "list_vendors",
+    {
+     "trade": "Plumbing"
+    },
+    {
+     "vendors": []
+    }
+   ]
+  ]
+ }
+]

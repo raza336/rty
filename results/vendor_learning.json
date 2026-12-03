@@ -1,0 +1,47 @@
+{
+ "random": {
+  "final_regret": 72.92,
+  "final_regret_ci": [
+   69.95,
+   75.88
+  ],
+  "show_rate_last100": 0.753,
+  "price_ratio_last100": 1.174
+ },
+ "top_rating": {
+  "final_regret": 54.62,
+  "final_regret_ci": [
+   47.52,
+   61.72
+  ],
+  "show_rate_last100": 0.816,
+  "price_ratio_last100": 1.239
+ },
+ "greedy_success": {
+  "final_regret": 53.16,
+  "final_regret_ci": [
+   47.7,
+   58.63
+  ],
+  "show_rate_last100": 0.795,
+  "price_ratio_last100": 1.162
+ },
+ "thompson (ours)": {
+  "final_regret": 36.92,
+  "final_regret_ci": [
+   35.26,
+   38.57
+  ],
+  "show_rate_last100": 0.838,
+  "price_ratio_last100": 1.077
+ },
+ "oracle": {
+  "final_regret": 0.0,
+  "final_regret_ci": [
+   0.0,
+   0.0
+  ],
+  "show_rate_last100": 0.891,
+  "price_ratio_last100": 1.052
+ }
+}

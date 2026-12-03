@@ -1,0 +1,164 @@
+{
+ "heldout_B|tfidf": {
+  "trade_acc": [
+   0.59,
+   0.016
+  ],
+  "urg_acc": [
+   0.595,
+   0.008
+  ],
+  "urg_macroF1": [
+   0.507,
+   0.014
+  ],
+  "emerg_recall": [
+   0.18,
+   0.035
+  ]
+ },
+ "heldout_B|tfidf+vec": {
+  "trade_acc": [
+   0.602,
+   0.019
+  ],
+  "urg_acc": [
+   0.618,
+   0.01
+  ],
+  "urg_macroF1": [
+   0.521,
+   0.015
+  ],
+  "emerg_recall": [
+   0.173,
+   0.03
+  ]
+ },
+ "heldout_B|keyword": {
+  "trade_acc": [
+   0.544,
+   0.009
+  ],
+  "urg_acc": [
+   0.56,
+   0.002
+  ],
+  "urg_macroF1": [
+   0.486,
+   0.005
+  ],
+  "emerg_recall": [
+   0.635,
+   0.023
+  ]
+ },
+ "heldout_B_vague|tfidf": {
+  "trade_acc": [
+   0.606,
+   0.02
+  ],
+  "urg_acc": [
+   0.615,
+   0.017
+  ],
+  "urg_macroF1": [
+   0.585,
+   0.019
+  ],
+  "emerg_recall": [
+   0.355,
+   0.022
+  ]
+ },
+ "heldout_B_vague|tfidf+vec": {
+  "trade_acc": [
+   0.617,
+   0.02
+  ],
+  "urg_acc": [
+   0.638,
+   0.015
+  ],
+  "urg_macroF1": [
+   0.601,
+   0.016
+  ],
+  "emerg_recall": [
+   0.355,
+   0.025
+  ]
+ },
+ "heldout_B_vague|keyword": {
+  "trade_acc": [
+   0.522,
+   0.009
+  ],
+  "urg_acc": [
+   0.54,
+   0.003
+  ],
+  "urg_macroF1": [
+   0.438,
+   0.009
+  ],
+  "emerg_recall": [
+   0.47,
+   0.027
+  ]
+ },
+ "hard_handwritten|tfidf": {
+  "trade_acc": [
+   0.944,
+   0.02
+  ],
+  "urg_acc": [
+   0.848,
+   0.016
+  ],
+  "urg_macroF1": [
+   0.855,
+   0.014
+  ],
+  "emerg_recall": [
+   0.8,
+   0.0
+  ]
+ },
+ "hard_handwritten|tfidf+vec": {
+  "trade_acc": [
+   0.96,
+   0.0
+  ],
+  "urg_acc": [
+   0.824,
+   0.02
+  ],
+  "urg_macroF1": [
+   0.827,
+   0.021
+  ],
+  "emerg_recall": [
+   0.8,
+   0.0
+  ]
+ },
+ "hard_handwritten|keyword": {
+  "trade_acc": [
+   0.96,
+   0.0
+  ],
+  "urg_acc": [
+   0.56,
+   0.0
+  ],
+  "urg_macroF1": [
+   0.489,
+   0.0
+  ],
+  "emerg_recall": [
+   0.8,
+   0.0
+  ]
+ }
+}
